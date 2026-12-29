@@ -1,13 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHISCO | Official Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d1a;
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #00d9ff;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 9vw, 80px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00d9ff;
+        }
+
+        .hero p {
+            color: #b8c4d9;
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 550px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            background: #00d9ff;
+            color: #080d1a;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8290a8;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>WELCOME TO MY WEBSITE</h1>
+    <header>
+        <div class="logo">CHISCO.</div>
+    </header>
 
-    <p>My first website was created with Termux!</p>
+    <section class="hero">
+        <h1>WELCOME TO <span>CHISCO</span></h1>
+
+        <p>
+            Welcome to my official website.
+            A place for creativity, innovation
+            and amazing digital experiences.
+        </p>
+
+        <a href="#about" class="button">EXPLORE MORE</a>
+    </section>
+
+    <section id="about" style="text-align:center;padding:40px;">
+        <h2>ABOUT CHISCO</h2>
+        <p style="margin-top:15px;color:#b8c4d9;">
+            Building something amazing, one step at a time.
+        </p>
+    </section>
+
+    <footer>
+        © 2026 CHISCO. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
