@@ -65,16 +65,55 @@ min-height: 45vh;
             padding: 25px;
             color: #8290a8;
        }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
+.logo {
+    color: #00d9ff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00d9ff;
+}
     </style>
 </head>
 
 <body>
 
-    <header>
-    </header>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">CHISCO</h2>
 
-    <section class="hero">
+        <div class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#accessories">STORE</a>
+            <a href="#about">ABOUT</a>
+            <a href="https://www.tiktok.com/@xxchisco" target="_blank" rel="noopener noreferrer">TIKTOK</a>
+        </div>
+    </nav>
+</header>
+<section class="hero" id="home">
         <h1>WELCOME TO <span>CHISCO</span></h1>
 
         <p>
